@@ -1,0 +1,16 @@
+{
+  "client_id": "https://denisdupeyron.github.io/omo-mcp-client/client.json",
+  "client_name": "OmO (Denis Dupeyron)",
+  "redirect_uris": [
+    "http://127.0.0.1:33418/callback",
+    "http://localhost:33418/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
